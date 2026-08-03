@@ -30,4 +30,4 @@ Python · FastAPI · LangGraph · LangChain · RAG · PostgreSQL · Qdrant · Re
 
 Open to **Applied AI / AI Engineering** roles — remote, US or EU.
 
-[LinkedIn]([https://linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/jason-daniel-b-148b83216/)) · winjasdan2@gmail.com
+[LinkedIn](https://www.linkedin.com/in/jason-daniel-b-148b83216/) · winjasdan2@gmail.com
